@@ -2,14 +2,19 @@
 
 ## I’m Boris, co-founder of [LarpCrew](https://larpcrew.com/). I build whatever I’m curious about.
 
-I started with Scratch in 2020. Since then I’ve played with a Raspberry Pi Pico, written userscripts for .io games and built a chess game in Unity.
+I started with Scratch in 2020. Since then I’ve experimented with embedded systems, written userscripts for .io games and built a chess game in Unity.
 
 <a href="https://github.com/BorisTsang/boristsang.com"><picture>
   <source media="(max-width: 620px)" srcset="assets/compact.svg">
   <img width="100%" src="assets/site.svg" alt="boristsang.com — latest commit on main and language breakdown by bytes">
 </picture></a>
 
-<sub>[Animation source](https://github.com/BorisTsang/boristsang.com/blob/dd5cf974f3f86e668e6f68dfc133073543772e4f/public/js/site.js#L266) · [Profile automation](https://github.com/BorisTsang/BorisTsang/blob/HEAD/.github/refresh.mjs)</sub>
+<details>
+<summary>Sources</summary>
+
+[Animation source](https://github.com/BorisTsang/boristsang.com/blob/dd5cf974f3f86e668e6f68dfc133073543772e4f/public/js/site.js#L266) · [Profile automation](https://github.com/BorisTsang/BorisTsang/blob/HEAD/.github/refresh.mjs)
+
+</details>
 
 ---
 
