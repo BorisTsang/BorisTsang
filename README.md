@@ -4,8 +4,6 @@ I’m Boris, co-founder of [LarpCrew](https://larpcrew.com/). I build whatever I
 
 I started with Scratch in 2020. Since then I’ve played with a Raspberry Pi Pico, written userscripts for .io games and built a chess game in Unity.
 
-I still don’t play chess.
-
 ### How the cards work
 
 Scroll down [my site](https://boristsang.com/#story) and the deck deals itself. Scroll back up and it packs itself away. My favourite detail is the shadow under each card. The higher it lifts, the further the shadow moves.
