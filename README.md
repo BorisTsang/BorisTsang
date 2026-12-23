@@ -1,11 +1,5 @@
-<img src="pfp.jpg" width="96" alt="Boris Tsang" align="left" />
+Hi, I'm Boris.
 
-# Boris Tsang
+I build whatever I'm curious about, with code, hardware, and AI. I've been coding since 2020, starting with games and embedded systems.
 
-I build whatever I'm curious about.
-
-I've been coding since 2020. Games, embedded systems, security, and whatever else I get curious about.
-
-**Site:** [boristsang.com](https://boristsang.com)
-
-[YouTube](https://www.youtube.com/@BorisTsang) · [Instagram](https://www.instagram.com/imboristsang/) · [X](https://x.com/imBorisTsang) · [hello@boristsang.com](mailto:hello@boristsang.com)
+My site is [boristsang.com](https://boristsang.com). The source is [here](https://github.com/BorisTsang/boristsang.com).
