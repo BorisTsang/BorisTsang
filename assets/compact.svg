@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="690" height="260" viewBox="0 0 690 260">
+<title>boristsang.com • main • 2026-12-23 • languages by bytes</title>
+<defs><clipPath id="box"><rect width="690" height="260" rx="22"/></clipPath>
+<clipPath id="portrait"><rect x="685" width="515" height="260"/></clipPath>
+<clipPath id="bar"><rect x="48" y="151" width="590" height="14" rx="7"/></clipPath></defs>
+<g clip-path="url(#box)" font-family="Arial,sans-serif" fill="#102b22">
+<rect width="690" height="260" fill="#fffaf1"/>
+
+<text x="46" y="77" font-size="51" font-weight="bold" letter-spacing="-2">boristsang.com</text>
+<text x="48" y="119" font-size="24" font-family="monospace">main · 74645cb · 2026-12-23</text>
+<rect x="48" y="151" width="217.42747007506594" height="14" fill="#af4b39" clip-path="url(#bar)"/>
+<circle cx="55" cy="202" r="7" fill="#af4b39"/><text x="71" y="210" font-size="24">HTML 37%</text>
+<rect x="265.4274700750659" y="151" width="210.73848650841956" height="14" fill="#b47b15" clip-path="url(#bar)"/>
+<circle cx="214" cy="202" r="7" fill="#b47b15"/><text x="230" y="210" font-size="24">JavaScript 36%</text>
+<rect x="476.16595658348547" y="151" width="161.8340434165145" height="14" fill="#407098" clip-path="url(#bar)"/>
+<circle cx="451" cy="202" r="7" fill="#407098"/><text x="467" y="210" font-size="24">CSS 27%</text>
+</g><rect x="1" y="1" width="688" height="258" rx="21" stroke="#102b22" stroke-opacity=".14" stroke-width="2" fill="none"/></svg>
